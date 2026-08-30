@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #0A0A0B;
+    color: #E2E8F0;
+  }
+  
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Bento grid dot matrix background */
+.bento-dot-grid {
+  background-image: radial-gradient(#262629 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom scrollbars for Bento Grid */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0B;
+}
+::-webkit-scrollbar-thumb {
+  background: #262629;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3F3F46;
+}
+
+/* Leaflet Dark Map Tile Inversion & Node Markers */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background-color: #0A0A0B !important;
+}
+
+.dark-tiles .leaflet-tile {
+  filter: brightness(0.6) invert(1) contrast(3) hue-rotate(200deg) saturate(0.2) brightness(0.7);
+}
+
+.custom-node-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Pulse animation for active routes */
+@keyframes signalPulse {
+  0% { stroke-dashoffset: 24; }
+  100% { stroke-dashoffset: 0; }
+}
+
+.animate-signal {
+  stroke-dasharray: 6 6;
+  animation: signalPulse 1.2s linear infinite;
+}

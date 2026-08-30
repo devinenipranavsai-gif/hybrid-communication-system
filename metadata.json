@@ -1,0 +1,6 @@
+{
+  "name": "Hybrid Resilient Communication System",
+  "description": "Multi-node resilient communication network simulator with adaptive routing, store-and-forward queueing, ESP32 firmware, and command dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
